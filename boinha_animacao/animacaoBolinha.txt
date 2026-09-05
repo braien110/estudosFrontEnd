@@ -1,0 +1,12 @@
+animação de bolinha
+
+tempo 1 = 3:06 
+tempo 2 = 2:24
+tempo 3 = 2:37
+tempo 4 = fracasso - esqueci o tempo de duração
+tempo 5 = 1:54
+tempo 6 = 2:29
+tempo 7 = 2:17 - esqueci o tempo novamente
+tempo 8 = 2:42 dupliquei a altura
+tempo 9 = 1:36
+

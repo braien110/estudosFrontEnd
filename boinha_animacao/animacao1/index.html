@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolinha animada</title>
+    <style>
+
+        .campo{
+            width: 80%;
+            height: auto;
+        }
+        .bolinha{
+            height: 100px;
+            width: 100px;
+            background-color: purple;
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+            left: 0;
+
+            animation: moverBolinha 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes moverBolinha{
+            from{
+                left: 0px;
+            } to{
+                left: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+        <div class="campo">
+            <div class="bolinha"></div>
+        </div>
+
+</body>
+</html>
