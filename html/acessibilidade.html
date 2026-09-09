@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="#" id="formulario">
+        <fieldset>
+            <legend>Informações pessoais</legend>
+
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome">
+
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" name="idade">
+        </fieldset>
+
+        <fieldset>
+            <legend>Endereço</legend>
+
+            <label for="cep">Cidade Estado Pais</label>
+            <input type="text" id="cep">
+
+            <label for="descricao">Descrição</label>
+            <textarea name="descrica" id="descricao"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Veiculo a comprar</legend>
+
+            <label for="carros">Carros disponivel</label>
+            <select name="carros" id="carros">
+                <optgroup label="Carros eletricos">
+                    <option value="byd">BYD g2</option>
+                    <option value="jeep">Jeep de baitola</option>
+                </optgroup>
+
+                <optgroup label="Carros de homem">
+                    <option value="vectra">Vectra 2.0</option>
+                    <option value="monza">Monza Tubarão</option>
+                </optgroup>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Navegador</legend>
+            <label for="navegador">Navegador Preferido:</label>
+
+            <input type="text" id="navegador" list="lista-navegadores" placeholder="Digite algo">
+
+            <datalist id="lista-navegadores">
+                <option value="Google Chrome">
+                <option value="Mozilla Firefox">
+                <option value="Microsoft Edge">
+                <option value="Safari">
+                <option value="Opera">
+            </datalist>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+
+</html>

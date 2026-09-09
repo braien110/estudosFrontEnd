@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="add">+</button>
+    <span id="qtd">0</span>
+    <button id="sub">-</button>
+    <script>
+        const qtd = document.getElementById('qtd')
+        let valor = 0;
+
+        document.getElementById('add').onclick = () => {
+            valor++
+            qtd.textContent = valor
+        }
+
+        document.getElementById('sub').onclick = () => {
+            if(valor > 0){
+
+                valor--;
+                qtd.textContent = valor
+            }
+        }
+
+    </script>
+</body>
+</html>

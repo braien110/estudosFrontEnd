@@ -5,3 +5,7 @@ tempo 2 = 1:49
 tempo 3 = 1.:38
 tempo 4 = 2:04 - muitos erros como clilcar fora de botões e digitação errada
 tempo 5 = 1:38
+tempo 6 = 1:48 
+tempo 7 = 1:59  - erro de digitação
+tempo 8 = 2:05 - erro de digitação
+tempo 9 = 1:40

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <section>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Cadastro</legend>
+
+                    <label for="estadoCivil">Estado civil</label>
+                    <select name="estadoCivil" id="estadoCivil" required>
+                        <option value="" selected disabled>Selecione um estado civil</option>
+                        <optgroup label="Estado Civil">
+                            <option value="solteiro">Solteiro(a)</option>
+                            <option value="viuvo">Viuvo(a)</option>
+                            <option value="casado">Casado(a)</option>
+                        </optgroup>
+                    </select>
+
+                    <label for="cidade">Cidades</label>
+                    <input type="text" name="cidade" id="cidade" list="cidades" required >
+
+                    <datalist id="cidades">
+                        <option value="São Paulo"></option>
+                        <option value="São Bernardo do Campo"></option>
+                        <option value="Regente Feijó"></option>
+                    </datalist>
+                </fieldset>
+
+                <button type="submit">Enviar dados</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

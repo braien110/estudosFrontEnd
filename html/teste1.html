@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Dados pessoais e Foto</legend>
+
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" id="nome" minlength="3" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" name="email" id="email" required>
+
+            <label for="foto">Foto de Perfil</label>
+            <input type="file" id="foto" name="foto" accept="image/jpeg, image/png">
+        </fieldset>
+        
+        <fieldset>
+            <legend>Perfil tecnico e Confirmação</legend>
+
+            <label for="experiencia">Nivel de experiencia</label>
+            <select name="experiencia" id="experiencia" required>
+                <option value="" disabled selected>Selecione um Nivel de experiencia</option>
+                <option value="iniciante">Iniciante</option>
+                <option value="intermediario">Intermediario</option>
+                <option value="avancado">Avançado</option>
+            </select>
+
+
+            <label for="linguagem">Lingaguem de preferencia:</label>
+            <input type="text" list="linguagemList" name="linguagem" id="linguagem" required>
+
+            <datalist id="linguagemList">
+                <option value="HTML"></option>
+                <option value="CSS"></option>
+                <option value="JavaScript"></option>
+                <option value="PHP"></option>
+            </datalist>
+
+            <label for="treino">Tempo de treino</label>
+            <input type="number" id="treino" name="treino" required min="4" max="40" step="2" >
+
+            <label for="motivacao">Motivação</label>
+            <textarea name="motivacao" id="motivacao" maxlength="200"></textarea>
+
+            <label for="termos">Aceito os termos da compeição</label>
+            <input type="checkbox" name="termos" id="termos" required>
+        </fieldset>
+
+        <button type="submit">Enviar cadastro</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+        <section>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Cadastrar um relatorio</legend>
+
+                    <label for="pdf">Envie o seu pdf</label>
+                    <input type="file" accept=".pdf" id="pdf" name="pdf" required>
+
+                    <label for="texto">Escreva um pequeno resumo</label>
+                    <input type="text" id="texto" name="texto" maxlength="300" required>
+
+                    <button type="submit">Enviar</button>   
+                </fieldset>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

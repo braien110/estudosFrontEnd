@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .modal{
+            height: 100%;
+            width: 100%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            background-color: #ccc;
+        }
+
+        .modal.ativo{
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <button id="abrir">abrir</button>
+
+    <div class="modal" id="modal">
+        <p>conteudo</p>
+        <button id="fechar">x</button>
+    </div>
+
+    <script>
+        const modal = document.getElementById('modal');
+        const abrir = document.getElementById('abrir').onclick = () => {modal.classList.add('ativo')}
+        const fechar = document.getElementById('fechar').onclick = () => {modal.classList.remove('ativo')}
+        </script>
+</body>
+</html>
